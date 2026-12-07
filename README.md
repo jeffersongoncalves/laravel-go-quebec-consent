@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 consent (s. 14: manifest, free, enlightened, for specific purposes) for [Laravel for Go](https://go.laravel.com): a `POST quebec/consent` endpoint for cookie banners that records a user's or a visitor's choice in the append-only ledger of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy), the `marketing` purpose, and claiming a visitor's choices when they log in. Purposes are declared on [laravel-go-quebec](https://github.com/jeffersongoncalves/laravel-go-quebec).
 
 Go port of [jeffersongoncalves/laravel-quebec-consent](https://github.com/jeffersongoncalves/laravel-quebec-consent).
